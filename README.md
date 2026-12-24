@@ -1,164 +1,80 @@
-<!-- Header -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0A0F,50:0D1B2A,100:0A0A0F&height=140&section=header&animation=fadeIn" />
-</div>
 
-<!-- Name + Role -->
-<div align="center">
-  <br/>
-  <img src="https://readme-typing-svg.demolab.com?font=Syne&weight=800&size=42&pause=99999&color=FFFFFF&center=true&vCenter=true&width=600&height=70&lines=Ahad+Naveed" alt="Ahad Naveed" />
-  <br/>
-  <img src="https://readme-typing-svg.demolab.com?font=DM+Sans&weight=400&size=16&pause=99999&color=6B7280&center=true&vCenter=true&width=560&height=30&lines=Senior+Flutter+Developer+%C2%B7+Mobile+Architect+%C2%B7+Founder" alt="Role" />
-  <br/><br/>
+<a href="https://ahadnaveed.com"><img src="assets/header.webp" width="100%" alt="An editor writes: class Ahad extends SeniorFlutterDeveloper, 6 years, 400+ apps, Sahiwal, Pakistan, team of Me, Claude, GPT and Gemini. The phone beside it builds the app with every line."></a>
 
-  <!-- Badges row -->
-  <img src="https://img.shields.io/badge/%F0%9F%9F%A2%20Open%20to%20Work-111827?style=flat-square" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/Flutter%20Developer-02569B?style=flat-square&logo=flutter&logoColor=white" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/4%2B%20Years-111827?style=flat-square" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/300%2B%20Apps%20Shipped-111827?style=flat-square" />
-  &nbsp;
-  <img src="https://komarev.com/ghpvc/?username=Ahad2222&style=flat-square&color=111827&label=views" />
+<br><br>
 
-  <br/><br/>
-
-  <!-- Social links -->
-  <a href="https://linkedin.com/in/ahadnaveed">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  &nbsp;
-  <a href="https://ahadnaveed.com">
-    <img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=googlechrome&logoColor=white" />
-  </a>
-  &nbsp;
-  <a href="mailto:ahadnaveed.dev@gmail.com">
-    <img src="https://img.shields.io/badge/Email%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
+<a href="https://ahadnaveed.com"><img src="assets/button-play.png" height="46" alt="Play with my portfolio"></a>&nbsp;
+<a href="https://www.linkedin.com/in/ahadnaveed"><img src="assets/button-linkedin.png" height="46" alt="LinkedIn"></a>&nbsp;
+<a href="mailto:ahadnaveed.dev@gmail.com"><img src="assets/button-email.png" height="46" alt="Email me"></a>&nbsp;
+<a href="https://wa.me/923049184381"><img src="assets/button-whatsapp.png" height="46" alt="WhatsApp"></a>
 
 </div>
 
+<br>
 
-<br/>
+## Hi, I'm Ahad. I build mobile apps with Flutter.
 
----
+Mostly the part you see and touch. **6 years, 400+ apps** for Android and iOS, from Sahiwal in Pakistan, for teams in any time zone.
 
-<br/>
+Most of my code belongs to clients, so it is private and this profile looks quiet. My portfolio is not: **[ahadnaveed.com](https://ahadnaveed.com)**
 
-## ✦ Core Expertise
+<br>
 
-<div align="center">
+## Five projects, five small worlds
+
 <table>
-  <tr>
-    <td align="center" width="220">
-      <br/>
-      <img src="https://img.shields.io/badge/Flutter%20%26%20Dart-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
-      <br/><br/>
-      <sub>Cross-platform apps with native performance.<br/>Clean architecture · Scalable codebases.</sub>
-      <br/><br/>
-    </td>
-    <td align="center" width="220">
-      <br/>
-      <img src="https://img.shields.io/badge/Firebase%20%26%20Cloud-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
-      <br/><br/>
-      <sub>Auth · Firestore · Storage · FCM<br/>Production-ready backends.</sub>
-      <br/><br/>
-    </td>
-    <td align="center" width="220">
-      <br/>
-      <img src="https://img.shields.io/badge/UI%20%2F%20UX%20Craft-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
-      <br/><br/>
-      <sub>Pixel-perfect from Figma to production.<br/>Animations · Micro-interactions.</sub>
-      <br/><br/>
-    </td>
-  </tr>
+<tr>
+<td width="50%"><a href="https://ahadnaveed.com/#project/ai"><img src="assets/work-ai.jpg" alt="AI companion"></a><br><b>AI companion</b><br>Streaming chat, voice, reminders, three languages. It thinks with Claude, Gemini or GPT.<br><code>Flutter</code> <code>Supabase</code> <code>TypeScript</code></td>
+<td width="50%"><a href="https://ahadnaveed.com/#project/fleet"><img src="assets/work-fleet.jpg" alt="Device platform"></a><br><b>Device platform</b><br>A macOS app, a Kotlin agent and a backend that work as one. 290+ automated tests.<br><code>Flutter Desktop</code> <code>Kotlin</code> <code>Supabase</code></td>
+</tr>
+<tr>
+<td><a href="https://ahadnaveed.com/#project/clinic"><img src="assets/work-clinic.jpg" alt="Clinic system"></a><br><b>Clinic system</b><br>One queue, four apps: for the patient, the reception, the doctor and the owner.<br><code>Flutter</code> <code>Firebase</code></td>
+<td><a href="https://ahadnaveed.com/#project/store"><img src="assets/work-store.jpg" alt="Shop manager"></a><br><b>Shop manager</b><br>The desk scans, the owner takes the money, and only then the stock changes.<br><code>Flutter</code></td>
+</tr>
+<tr>
+<td colspan="2"><a href="https://ahadnaveed.com/#project/grid"><img src="assets/work-grid.jpg" alt="GameGrid"></a><br><b>GameGrid</b><br>A sports app that runs live inside my portfolio. No video, no picture: open it and touch it.<br><code>Flutter</code></td>
+</tr>
 </table>
-</div>
 
-<br/>
+<br>
 
----
+## What I work with
 
-<br/>
+| | |
+|:--|:--|
+| **Mobile** | Flutter, Dart, Kotlin, Android, iOS, responsive UI, localization |
+| **Architecture** | GetX, Provider, BLoC, Clean Architecture, MVVM |
+| **Backend** | Supabase, PostgreSQL, Row Level Security, Firebase, REST APIs |
+| **Integrations** | Stripe, RevenueCat, Google Maps, push notifications, Google and Apple sign-in |
+| **Quality** | Unit, widget and database tests, code review, GitHub Actions |
+| **AI** | Claude, GPT, Gemini, agents, MCP servers, Claude Code skills |
 
-## ✦ Tech Stack
+<br>
 
-<div align="center">
+## I lead, my AI helpers work beside me
 
-**Mobile**&nbsp;&nbsp;
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+- Clear project rules before the first line of code
+- Automated tests on what matters
+- A human reads the code before it ships
 
-**State Management**&nbsp;&nbsp;
-![BLoC](https://img.shields.io/badge/BLoC-02569B?style=flat-square&logo=flutter&logoColor=white)
-![Riverpod](https://img.shields.io/badge/Riverpod-00B4D8?style=flat-square&logo=flutter&logoColor=white)
-![Provider](https://img.shields.io/badge/Provider-7B61FF?style=flat-square&logo=flutter&logoColor=white)
-![GetX](https://img.shields.io/badge/GetX-8B0000?style=flat-square&logo=flutter&logoColor=white)
+<br>
 
-**Backend & Cloud**&nbsp;&nbsp;
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
-![REST API](https://img.shields.io/badge/REST%20API-FF6B35?style=flat-square&logo=postman&logoColor=white)
-![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+## Where I worked
 
-**Tooling**&nbsp;&nbsp;
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
+| | | |
+|:--|:--|:--|
+| **Duseca Software** | Senior Flutter Developer | 2021 to now, 300+ client apps |
+| **Fiverr and Upwork** | Freelance Flutter Developer | 2021 to 2024 |
+| **MasterMind Technologies** | Flutter Developer, contract | 2022 |
+| **Terasharp Software House** | Flutter Developer | 2020 to 2022 |
 
-</div>
-
-<br/>
-
----
-
-<br/>
-
-## ✦ GitHub Stats
+<br>
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Ahad2222&show_icons=true&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=ffffff&icon_color=4B5563&text_color=4B5563&ring_color=ffffff&include_all_commits=true&count_private=true" />
-&nbsp;&nbsp;
-<img height="165" src="https://github-readme-streak-stats.herokuapp.com?user=Ahad2222&theme=github-dark-blue&hide_border=true&background=0D1117&ring=ffffff&fire=ffffff&currStreakLabel=ffffff&sideLabels=4B5563&dates=4B5563&sideNums=ffffff&currStreakNum=ffffff" />
+### AI made everyone a developer. So, can you build this?
 
-<br/><br/>
+Open **[ahadnaveed.com](https://ahadnaveed.com)**, find the one thing you could not build, and tell me.
 
-<img height="145" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ahad2222&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=ffffff&text_color=4B5563&langs_count=5" />
-
-</div>
-
-<br/>
-
----
-
-<br/>
-
-<!-- Footer CTA -->
-<div align="center">
-
-**Let's build something remarkable.**
-
-<sub>Open to freelance projects &nbsp;·&nbsp; Remote full-time roles &nbsp;·&nbsp; Technical consultations</sub>
-
-<br/>
-
-<a href="mailto:ahadnaveed.dev@gmail.com">
-  <img src="https://img.shields.io/badge/%E2%86%92%20Get%20In%20Touch-111827?style=for-the-badge" />
-</a>
-
-<br/><br/>
-
-<sub>Made with ❤️ in Flutter · Sahiwal, Pakistan</sub>
-
-</div>
-
-<br/>
-
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0A0F,50:0D1B2A,100:0A0A0F&height=100&section=footer&animation=fadeIn" />
 </div>
