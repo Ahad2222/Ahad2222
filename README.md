@@ -13,9 +13,9 @@
 
 <br>
 
-## Hi, I'm Ahad. I build mobile apps with Flutter.
+## Hi, I'm Ahad, a Flutter and UI developer in Pakistan.
 
-Mostly the part you see and touch. **6 years, 400+ apps** for Android and iOS, from Sahiwal in Pakistan, for teams in any time zone.
+I build mobile apps, mostly the part you see and touch. **6 years, 400+ apps** for Android and iOS, from the city of Sahiwal, for teams in any time zone.
 
 Most of my code belongs to clients, so it is private and this profile looks quiet. My portfolio is not: **[ahadnaveed.com](https://ahadnaveed.com)**
 
@@ -57,6 +57,20 @@ Most of my code belongs to clients, so it is private and this profile looks quie
 - Clear project rules before the first line of code
 - Automated tests on what matters
 - A human reads the code before it ships
+
+<br>
+
+## What people I worked with say
+
+> "I strongly believe that Ahad is the best front end developer, and I would highly recommend him to anyone looking for an exceptional and reliable front end developer."
+>
+> Zaid Al Haris, Co-founder, Infinity Software
+
+> "One of the best developer I have ever seen, no one compares to him in the Flutter UI development."
+>
+> Shayan Iqbal, Senior Flutter Developer
+
+Word for word from [LinkedIn](https://www.linkedin.com/in/ahadnaveed/details/recommendations/), where you can read all eight.
 
 <br>
 
