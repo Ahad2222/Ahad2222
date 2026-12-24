@@ -29,11 +29,11 @@
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   &nbsp;
-  <a href="https://ahadnaveedportfolio-e7142.web.app">
+  <a href="https://ahadnaveed.com">
     <img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=googlechrome&logoColor=white" />
   </a>
   &nbsp;
-  <a href="mailto:your@email.com">
+  <a href="mailto:ahadnaveed.dev@gmail.com">
     <img src="https://img.shields.io/badge/Email%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 
@@ -147,7 +147,7 @@
 
 <br/>
 
-<a href="mailto:your@email.com">
+<a href="mailto:ahadnaveed.dev@gmail.com">
   <img src="https://img.shields.io/badge/%E2%86%92%20Get%20In%20Touch-111827?style=for-the-badge" />
 </a>
 
